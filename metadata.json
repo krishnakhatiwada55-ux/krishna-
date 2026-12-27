@@ -1,0 +1,6 @@
+{
+  "name": "Mero Quotation",
+  "description": "Offline Nepali quotation and estimate maker with Bikram Sambat (BS) and AD dual date support, VAT calculation, customer directory, and A4 PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
